@@ -5,7 +5,7 @@ from PySide6.QtWidgets import QDialog, QDialogButtonBox, QLabel, QVBoxLayout, QW
 APP_NAME = "Linxira Kernel Manager"
 APP_VERSION = "0.1.2"
 HOMEPAGE_URL = "https://linxira.github.io/"
-REPOSITORY_URL = "https://github.com/Linxira-OS/linxira-kernel-manager"
+REPOSITORY_URL = "https://github.com/Linxira/linxira-kernel-manager"
 ISSUES_URL = f"{REPOSITORY_URL}/issues"
 DOCUMENTATION_URL = "https://linxira.github.io/linxira-wiki/"
 
